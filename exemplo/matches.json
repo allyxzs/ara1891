@@ -1,0 +1,49 @@
+{
+  "group": 4,
+  "matches": [
+    {
+      "opponent": "North City",
+      "city": "North City",
+      "date": "2027-02-06",
+      "kickoff": "19:45",
+      "distance_km": 320,
+      "ticket": 45,
+      "transport": 68,
+      "away_capacity": 3000,
+      "demand_pct": 92
+    },
+    {
+      "opponent": "Harbor United",
+      "city": "Harbor Town",
+      "date": "2027-02-20",
+      "kickoff": "16:00",
+      "distance_km": 140,
+      "ticket": 38,
+      "transport": 34,
+      "away_capacity": 1800,
+      "demand_pct": 64
+    },
+    {
+      "opponent": "Mountain Rovers",
+      "city": "Alto Pico",
+      "date": "2027-03-06",
+      "kickoff": "21:00",
+      "distance_km": 520,
+      "ticket": 52,
+      "transport": 110,
+      "away_capacity": 2500,
+      "demand_pct": 81
+    },
+    {
+      "opponent": "Capital FC",
+      "city": "Capital",
+      "date": "2027-03-20",
+      "kickoff": "18:30",
+      "distance_km": 260,
+      "ticket": 60,
+      "transport": 55,
+      "away_capacity": 5000,
+      "demand_pct": 97
+    }
+  ]
+}
